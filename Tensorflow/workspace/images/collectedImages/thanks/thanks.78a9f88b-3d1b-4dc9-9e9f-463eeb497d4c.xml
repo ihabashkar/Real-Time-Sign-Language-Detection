@@ -1,0 +1,26 @@
+<annotation>
+	<folder>thanks</folder>
+	<filename>thanks.78a9f88b-3d1b-4dc9-9e9f-463eeb497d4c.jpg</filename>
+	<path>C:\Users\Chibueze Eburuoh\Real-Time-Sign-Language-Detection\Tensorflow\workspace\images\collectedImages\thanks\thanks.78a9f88b-3d1b-4dc9-9e9f-463eeb497d4c.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>480</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>thanks</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>97</xmin>
+			<ymin>259</ymin>
+			<xmax>540</xmax>
+			<ymax>447</ymax>
+		</bndbox>
+	</object>
+</annotation>

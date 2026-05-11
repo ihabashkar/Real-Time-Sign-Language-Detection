@@ -1,0 +1,26 @@
+<annotation>
+	<folder>no</folder>
+	<filename>no.43730502-6d3f-4cb3-bd26-d268fcd62ac1.jpg</filename>
+	<path>C:\Users\Chibueze Eburuoh\Real-Time-Sign-Language-Detection\Tensorflow\workspace\images\collectedImages\no\no.43730502-6d3f-4cb3-bd26-d268fcd62ac1.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>480</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>no</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>184</xmin>
+			<ymin>167</ymin>
+			<xmax>377</xmax>
+			<ymax>405</ymax>
+		</bndbox>
+	</object>
+</annotation>

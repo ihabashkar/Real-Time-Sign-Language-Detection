@@ -1,0 +1,26 @@
+<annotation>
+	<folder>iloveyou</folder>
+	<filename>iloveyou.b8fafec5-9f3a-4fad-949f-5e6bce046bac.jpg</filename>
+	<path>C:\Users\Chibueze Eburuoh\Real-Time-Sign-Language-Detection\Tensorflow\workspace\images\collectedImages\iloveyou\iloveyou.b8fafec5-9f3a-4fad-949f-5e6bce046bac.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>480</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>iloveyou</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>132</xmin>
+			<ymin>286</ymin>
+			<xmax>400</xmax>
+			<ymax>455</ymax>
+		</bndbox>
+	</object>
+</annotation>
